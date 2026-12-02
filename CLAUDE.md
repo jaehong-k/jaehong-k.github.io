@@ -19,6 +19,7 @@ Full design token reference → see DESIGN.md.
 - Layout: single-column, centered, max-width 720px
 - Hover transitions only (no scroll animations, no page transitions)
 - Fully responsive, mobile-first (breakpoint: 580px)
+  - Under 580px: the nav hides the name and centers the five links (all five must fit at 320px); the profile stacks with the photo (140px) above the name and bio.
 - No heavy JS frameworks — pure HTML/CSS/JS
 
 Writing style in all copy: plain, direct English. No LLM-style words (notably, furthermore, crucially, etc.). No excessive em dashes.
@@ -98,7 +99,7 @@ Section heading is "Selected Publications" (KCI papers are left out, same as the
 
 - Human Behavior (`h3.pub-group`)
   - Moral emotions in the attention economy (`h4.pub-subgroup`): USENIX Security 2026, WWW 2026, ACL 2024
-  - Human behavior on the dark web: IMC 2026, EMNLP 2025
+  - Communities on the dark web: IMC 2026, EMNLP 2025 (both study communities on Dread: sense of community, and how the forum is organized and governed)
 - Machine Behavior: under-review paper (title and italic "Under review", no authors), ACL 2026
 
 Subgroup labels are the same size as the group heading (15px), regular weight, with a round bullet (•) in front. News acceptance lines all use the same form, "Paper accepted to VENUE. FLAG See you in CITY!" (the eCrime line too, by Jaehong's choice, although a co-author presented it). The eCrime 2026 paper is in News only, not in this list.

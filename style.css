@@ -591,8 +591,16 @@ footer p + p {
 /* ── Responsive ───────────────────────────────────── */
 
 @media (max-width: 580px) {
+  .nav-name {
+    display: none;
+  }
+
+  .nav-inner {
+    justify-content: center;
+  }
+
   .nav-links {
-    gap: 14px;
+    gap: 16px;
   }
 
   .nav-links a {
@@ -600,12 +608,12 @@ footer p + p {
   }
 
   .profile-grid {
-    grid-template-columns: 120px 1fr;
-    gap: 16px;
+    grid-template-columns: 1fr;
+    gap: 20px;
   }
 
   .profile-photo {
-    width: 120px;
+    width: 140px;
     height: auto;
     border-radius: 8px;
   }
@@ -627,5 +635,15 @@ footer p + p {
   .edu-year {
     color: var(--text-secondary);
     font-size: 12px;
+  }
+}
+
+@media (max-width: 360px) {
+  .nav-inner {
+    padding: 0 12px;
+  }
+
+  .nav-links {
+    gap: 9px;
   }
 }

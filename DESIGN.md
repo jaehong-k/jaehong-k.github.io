@@ -122,8 +122,8 @@ All transitions: `0.15s` on `color` and `border-color`.
 
 ## Responsive (≤580px)
 
-- Nav gap: `24px → 14px`, font: `13px → 12px`
-- Profile: single column, photo `88px` circle
+- Nav: name hidden, links centered, gap `24px → 16px` (9px under 360px), font `13px → 12px`
+- Profile: single column, photo 140px above the name and bio
 - Section padding: `64/56px → 48/44px`
 - Edu items: stack vertically
 
