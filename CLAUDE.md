@@ -97,22 +97,20 @@ Two threads:
 Section heading is "Selected Publications" (KCI papers are left out, same as the industry CV). Entries are grouped by theme, matching the two Research threads:
 
 - Human Behavior (`h3.pub-group`)
-  - Moral emotions in the attention economy (`h4.pub-subgroup`): USENIX Security 2026, WWW 2026, ACL 2024, eCrime 2026
+  - Moral emotions in the attention economy (`h4.pub-subgroup`): USENIX Security 2026, WWW 2026, ACL 2024
   - Human behavior on the dark web: IMC 2026, EMNLP 2025
 - Machine Behavior: under-review paper (Under Review badge, title only, no authors), ACL 2026
 
+Subgroup labels are the same size as the group heading (15px), regular weight, with a round bullet (•) in front. A co-author presented the eCrime paper, so its News line says "Paper presented at" with no flag and no "See you in". The eCrime 2026 paper is in News only, not in this list.
+Font sizes sitewide: 24 / 15 / 13 / 12px only (see DESIGN.md).
+
 Within a group, first-author and co-first-author papers come first. Show venue badge, paper link, and classifier link where available. A paper without a link yet shows `.link-soon` "To appear".
-Below the badge row, `.venue-note` (12px secondary, own line) gives the acceptance rate and Google Scholar rank. Copy the wording from the CV so the two stay aligned; leave it out when the CV has none (eCrime).
+Next to the badge, `.venue-full` holds one short gray line: the acceptance rate and Google Scholar rank, copied from the CV so the two stay aligned. When that leaves room on the row (IMC), or the CV has no stats, it shows the venue's full name instead or as well. The full name is always in the span's `title` tooltip. Keep this to one line; do not add a second line under the badge.
 Venue badge format: `CONFERENCE YEAR (Findings)` for findings, `CONFERENCE YEAR` for main track.
 Next to the badge, `.venue-full` shows the conference's full name in 12px secondary gray, so non-specialist readers know the venue. It goes last in `.pub-meta` — after any award badge, so the chips stay grouped:
 IMC → ACM Internet Measurement Conference · USENIX Security → USENIX Security Symposium · ACL → Association for Computational Linguistics · WWW → The Web Conference · EMNLP → Empirical Methods in Natural Language Processing
 Classifier link label: "Korean & English Moral Emotion Classifier + Tutorial"
-Authors: each entry has a `.pub-authors` line (13.5px, secondary) between the title and the links, with full names in paper order. Jaehong Kim is in `<strong>` (weight 500, primary text color). `*` marks equal contribution, explained once by `.pub-note` below the list.
-
----
-
-**Praise Attracts, Blame Echoes: Suspected Foreign Influence in Korean News Discussions on YouTube**
-eCrime 2026 (APWG Symposium on Electronic Crime Research) — to appear, no link yet
+Authors: each entry has a `.pub-authors` line (13px, secondary) between the title and the links, with full names in paper order. Jaehong Kim is in `<strong>` (weight 500, primary text color). `*` marks equal contribution, explained once by `.pub-note` right next to the "Selected Publications" heading (inside `.section-head`), so readers see it before the list.
 
 ---
 
@@ -160,10 +158,10 @@ Classifier: https://github.com/Paul-scpark/Moral-Emotion
 Date format: `Mon YYYY` — no brackets, no dashes. Use flag emoji for country transitions.
 Show most recent first.
 
-Paper acceptance entries carry a second line (`.news-paper`, italic, 13.5px, secondary) with the full paper title, linked to the paper when a URL exists.
+Paper acceptance entries carry a second line (`.news-paper`, italic, 13px, secondary) with the full paper title, linked to the paper when a URL exists.
 
 ```
-Nov 2026    Paper accepted to eCrime 2026
+Nov 2026    Paper presented at eCrime 2026 in Lisbon
               Praise Attracts, Blame Echoes: Suspected Foreign Influence in Korean News Discussions on YouTube
 Aug 2026    Paper accepted to IMC 2026. 🇩🇪 See you in Karlsruhe!
               Nothing to Dread: A Measurement Study of a Dark Web Social Forum

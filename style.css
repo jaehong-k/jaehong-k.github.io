@@ -54,7 +54,7 @@ nav {
 }
 
 .nav-name {
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 600;
   letter-spacing: -0.01em;
   color: var(--text);
@@ -112,7 +112,7 @@ section + section {
 }
 
 h2 {
-  font-size: 12.5px;
+  font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -186,7 +186,7 @@ h1 {
 }
 
 .profile-link {
-  font-size: 14px;
+  font-size: 13px;
   color: var(--text-secondary);
   text-decoration: none;
   transition: color 0.15s;
@@ -281,15 +281,21 @@ h1 {
   margin: 40px 0 4px;
 }
 
-h2 + .pub-group {
+.section-head + .pub-group {
   margin-top: 0;
 }
 
 .pub-subgroup {
-  font-size: 13px;
-  font-weight: 500;
-  color: var(--text-secondary);
+  font-size: 15px;
+  font-weight: 400;
+  color: var(--text);
   margin: 28px 0 16px;
+}
+
+.pub-subgroup::before {
+  content: "\2022";
+  margin-right: 8px;
+  color: var(--text-secondary);
 }
 
 .pub-group + .pub-subgroup {
@@ -312,7 +318,7 @@ h2 + .pub-group {
 }
 
 .pub-item {
-  padding: 20px 0;
+  padding: 16px 0;
   border-bottom: 1px solid var(--border);
 }
 
@@ -350,12 +356,6 @@ h2 + .pub-group {
   color: var(--text-secondary);
 }
 
-.venue-note {
-  flex-basis: 100%;
-  font-size: 12px;
-  color: var(--text-secondary);
-}
-
 .pub-title {
   font-size: 15px;
   font-weight: 500;
@@ -365,7 +365,7 @@ h2 + .pub-group {
 }
 
 .pub-authors {
-  font-size: 13.5px;
+  font-size: 13px;
   line-height: 1.6;
   color: var(--text-secondary);
   margin-bottom: 10px;
@@ -376,10 +376,20 @@ h2 + .pub-group {
   color: var(--text);
 }
 
+.section-head {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.section-head h2 {
+  margin-bottom: 0;
+}
+
 .pub-note {
   font-size: 12px;
   color: var(--text-secondary);
-  margin-top: 16px;
 }
 
 .pub-links {
@@ -410,7 +420,7 @@ h2 + .pub-group {
 }
 
 .award-badge {
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 500;
   color: #b45309;
   background: #fffbeb;
@@ -471,7 +481,7 @@ h2 + .pub-group {
 }
 
 .news-date {
-  font-size: 14px;
+  font-size: 13px;
   color: var(--text-secondary);
   white-space: nowrap;
   font-variant-numeric: tabular-nums;
@@ -485,7 +495,7 @@ h2 + .pub-group {
 .news-paper {
   display: block;
   margin-top: 3px;
-  font-size: 13.5px;
+  font-size: 13px;
   font-style: italic;
   color: var(--text-secondary);
 }
@@ -542,7 +552,7 @@ h2 + .pub-group {
 }
 
 .edu-school {
-  font-size: 14px;
+  font-size: 13px;
   color: var(--text-secondary);
 }
 
@@ -559,7 +569,7 @@ h2 + .pub-group {
 }
 
 .edu-year {
-  font-size: 14px;
+  font-size: 13px;
   color: var(--text-secondary);
   white-space: nowrap;
   flex-shrink: 0;

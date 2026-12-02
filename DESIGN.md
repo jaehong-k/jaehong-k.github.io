@@ -23,27 +23,33 @@ All secondary/muted text uses `--text-secondary` (#6b6860) — warm stone, not c
 | Element | Size | Weight | Notes |
 |---|---|---|---|
 | `h1` (name) | 24px | 600 | `letter-spacing: -0.02em` |
-| `h2` (section label) | 12.5px | 600 | Uppercase, `letter-spacing: 0.08em` |
 | Body base | 15px | 400 | `line-height: 1.6` |
 | Profile bio | 15px | 400 | `line-height: 1.75` |
 | Research paragraphs | 15px | 400 | `line-height: 1.8` |
+| Nav name | 15px | 600 | — |
+| Pub group (`h3`) | 15px | 600 | Human Behavior / Machine Behavior |
+| Pub subgroup (`h4`) | 15px | 400 | Round bullet (•) via `::before`, not bold |
 | Pub title | 15px | 500 | — |
 | Ongoing title | 15px | 400 | — |
 | News text | 15px | 400 | — |
 | Edu degree | 15px | 500 | — |
 | Profile tagline | 13px | 400 | `letter-spacing: 0.03em`, `--text-secondary` |
-| Nav name | 14px | 600 | — |
-| Profile links | 14px | 400 | — |
-| News date | 14px | 400 | `font-variant-numeric: tabular-nums` |
-| Edu school | 14px | 400 | — |
-| Edu year | 14px | 400 | — |
+| Profile links | 13px | 400 | — |
 | Nav links | 13px | 400 | — |
+| News date | 13px | 400 | `font-variant-numeric: tabular-nums` |
+| News paper title | 13px | 400 | Italic |
+| Pub authors | 13px | 400 | Own name 500 |
 | Pub links | 13px | 400 | Border button style |
+| Edu school / year | 13px | 400 | — |
 | Edu note | 13px | 400 | Italic |
+| `h2` (section label) | 12px | 600 | Uppercase, `letter-spacing: 0.08em` |
 | Venue badge | 12px | 600 | Uppercase |
+| Venue stats line | 12px | 400 | `--text-secondary` |
 | Status badge | 12px | 600 | Uppercase |
+| Award badge | 12px | 500 | — |
 | Footer | 12px | 400 | — |
-| Award badge | 11px | 500 | — |
+
+Only four sizes are used: 24px (name), 15px (content), 13px (secondary), 12px (labels and badges). Do not add in-between sizes such as 14px or 13.5px.
 
 **Font stack:** `-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Helvetica Neue', sans-serif`
 
