@@ -325,7 +325,25 @@ h1 {
   font-weight: 500;
   line-height: 1.6;
   color: var(--text);
+  margin-bottom: 4px;
+}
+
+.pub-authors {
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--text-secondary);
   margin-bottom: 10px;
+}
+
+.pub-authors strong {
+  font-weight: 500;
+  color: var(--text);
+}
+
+.pub-note {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-top: 16px;
 }
 
 .pub-links {

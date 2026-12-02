@@ -99,6 +99,7 @@ Venue badge format: `CONFERENCE YEAR (Findings)` for findings, `CONFERENCE YEAR`
 Next to the badge, `.venue-full` shows the conference's full name in 12px secondary gray, so non-specialist readers know the venue. It goes last in `.pub-meta` — after any award badge, so the chips stay grouped:
 IMC → ACM Internet Measurement Conference · USENIX Security → USENIX Security Symposium · ACL → Association for Computational Linguistics · WWW → The Web Conference · EMNLP → Empirical Methods in Natural Language Processing
 Classifier link label: "Korean & English Moral Emotion Classifier + Tutorial"
+Authors: each entry has a `.pub-authors` line (13.5px, secondary) between the title and the links, with full names in paper order. Jaehong Kim is in `<strong>` (weight 500, primary text color). `*` marks equal contribution, explained once by `.pub-note` below the list.
 
 ---
 
@@ -149,7 +150,9 @@ Show most recent first.
 Paper acceptance entries carry a second line (`.news-paper`, italic, 13.5px, secondary) with the full paper title, linked to the paper when a URL exists.
 
 ```
-Aug 2026    Paper accepted to IMC 2026
+Nov 2026    Paper accepted to eCrime 2026
+              Praise Attracts, Blame Echoes: Suspected Foreign Influence in Korean News Discussions on YouTube
+Aug 2026    Paper accepted to IMC 2026. 🇩🇪 See you in Karlsruhe!
               Nothing to Dread: A Measurement Study of a Dark Web Social Forum
 Jun 2026    Paper accepted to USENIX Security 2026. 🇺🇸 See you in Baltimore!
               Cross-National Information Attacks: A Two-Decade Analysis of Troll Behavior in Korea
