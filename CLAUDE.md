@@ -62,7 +62,7 @@ Note: News is second (right after Profile) so recent activity is visible immedia
   - Ongoing collaboration with Cha after internships
 - Funding: Hyundai Motor Chung Mong-Koo Foundation
 - Media/impact (last line of bio): "Beyond academia, my research on foreign-linked influence operations has received national media coverage, including an SBS News report (https://www.youtube.com/watch?v=gKBfYfSll04) with over 1.2 million views, and has contributed to policy discussions among lawmakers." View count is as of Sep 2026; wording matches the CV.
-- Profile photo: `Jaehong profile 5_final.jpeg` (full-body shot, converted from IMG_4207 3.HEIC, top-trimmed)
+- Profile photo: `Jaehong_profile_indoor.jpg` (indoor shot against a brick wall; made from `Indoor.JPG` by trimming the left and right edges and resizing to 800px wide)
 
 Bio wording: "I am a Ph.D. candidate at the Korea Advanced Institute of Science and Technology (KAIST) ... I completed two research internships at the Max Planck Institute for Security and Privacy (MPI-SP), supervised by computational social scientist Meeyoung Cha, with whom I continue to collaborate."
 
@@ -99,18 +99,17 @@ Section heading is "Selected Publications" (KCI papers are left out, same as the
 - Human Behavior (`h3.pub-group`)
   - Moral emotions in the attention economy (`h4.pub-subgroup`): USENIX Security 2026, WWW 2026, ACL 2024
   - Human behavior on the dark web: IMC 2026, EMNLP 2025
-- Machine Behavior: under-review paper (Under Review badge, title only, no authors), ACL 2026
+- Machine Behavior: under-review paper (title and italic "Under review", no authors), ACL 2026
 
-Subgroup labels are the same size as the group heading (15px), regular weight, with a round bullet (•) in front. A co-author presented the eCrime paper, so its News line says "Paper presented at" with no flag and no "See you in". The eCrime 2026 paper is in News only, not in this list.
+Subgroup labels are the same size as the group heading (15px), regular weight, with a round bullet (•) in front. News acceptance lines all use the same form, "Paper accepted to VENUE. FLAG See you in CITY!" (the eCrime line too, by Jaehong's choice, although a co-author presented it). The eCrime 2026 paper is in News only, not in this list.
 Font sizes sitewide: 24 / 15 / 13 / 12px only (see DESIGN.md).
 
-Within a group, first-author and co-first-author papers come first. Show venue badge, paper link, and classifier link where available. A paper without a link yet shows `.link-soon` "To appear".
-Next to the badge, `.venue-full` holds one short gray line: the acceptance rate and Google Scholar rank, copied from the CV so the two stay aligned. When that leaves room on the row (IMC), or the CV has no stats, it shows the venue's full name instead or as well. The full name is always in the span's `title` tooltip. Keep this to one line; do not add a second line under the badge.
-Venue badge format: `CONFERENCE YEAR (Findings)` for findings, `CONFERENCE YEAR` for main track.
-Next to the badge, `.venue-full` shows the conference's full name in 12px secondary gray, so non-specialist readers know the venue. It goes last in `.pub-meta` — after any award badge, so the chips stay grouped:
-IMC → ACM Internet Measurement Conference · USENIX Security → USENIX Security Symposium · ACL → Association for Computational Linguistics · WWW → The Web Conference · EMNLP → Empirical Methods in Natural Language Processing
+Within a group, first-author and co-first-author papers come first. Show the venue line, paper link, and classifier link where available. A paper without a link yet shows `.link-soon` "To appear".
+Entry order inside each `.pub-item`: title, authors, venue line (`.pub-meta`), link buttons. There are no divider lines between entries; spacing (24px) separates them.
+Venue line: the venue is plain italic text in `.venue` (13px, primary color), written `CONFERENCE YEAR (Findings)` for findings and `CONFERENCE YEAR` for main track. No box or colored badge. The under-review paper shows italic "Under review" in the same place.
+After the venue, `.venue-full` (13px, secondary, joined with a middle dot) gives the acceptance rate and Google Scholar rank, copied from the CV so the two stay aligned. Where it fits (IMC) it also carries the venue's full name; the full name is always in the span's `title` tooltip. An award (EMNLP: "Best Resource Paper Nominated") is plain amber text in `.pub-award` right after the paper title, with no box.
 Classifier link label: "Korean & English Moral Emotion Classifier + Tutorial"
-Authors: each entry has a `.pub-authors` line (13px, secondary) between the title and the links, with full names in paper order. Jaehong Kim is in `<strong>` (weight 500, primary text color). `*` marks equal contribution, explained once by `.pub-note` right next to the "Selected Publications" heading (inside `.section-head`), so readers see it before the list.
+Authors: each entry has a `.pub-authors` line (13px, secondary) between the title and the links, with full names in paper order. Jaehong Kim is in `<strong>` (weight 500, primary text color). `*` marks equal contribution, explained once by `.pub-note` right next to the "Selected Publications" heading (inside `.section-head`), so readers see it before the list. The same row ends with "Full list: Google Scholar" (`.pub-full`, right-aligned, linked to the Scholar profile), matching the CV.
 
 ---
 
@@ -161,7 +160,7 @@ Show most recent first.
 Paper acceptance entries carry a second line (`.news-paper`, italic, 13px, secondary) with the full paper title, linked to the paper when a URL exists.
 
 ```
-Nov 2026    Paper presented at eCrime 2026 in Lisbon
+Nov 2026    Paper accepted to eCrime 2026. 🇵🇹 See you in Lisbon!
               Praise Attracts, Blame Echoes: Suspected Foreign Influence in Korean News Discussions on YouTube
 Aug 2026    Paper accepted to IMC 2026. 🇩🇪 See you in Karlsruhe!
               Nothing to Dread: A Measurement Study of a Dark Web Social Forum
@@ -242,10 +241,8 @@ Only at transition points, not on every entry.
 
 | Type | Color | Usage |
 |---|---|---|
-| Venue | Indigo (#4f46e5 on #eef2ff) | Conference name |
-| Under Review | Amber (#b45309 on #fffbeb) | Selected Publications (Machine Behavior) |
 | Ongoing | Gray (--text-secondary on #f3f4f6) | Ongoing Work |
-| Award | Amber with border (#fde68a) | Best Paper nomination |
+| Award | Amber text (#b45309), no box | Next to the paper title |
 | Cum Laude | Amber italic, inline | Degree line |
 
 ---

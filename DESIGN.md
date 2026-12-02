@@ -9,10 +9,9 @@
 | `--text-body` | `#374151` | Body copy (bio, research, pub titles) |
 | `--text-secondary` | `#6b6860` | Warm gray — nav links, dates, labels |
 | `--border` | `#e2ddd8` | All dividers and borders (warm undertone) |
-| `--accent` | `#4f46e5` | Indigo — venue badges, active nav, link hover |
-| `--accent-bg` | `#eef2ff` | Indigo tint — venue badge background, pub-link hover bg |
-| Amber | `#b45309` / `#fffbeb` | Under Review badge, award badge, Cum Laude |
-| Amber border | `#fde68a` | Award badge border only |
+| `--accent` | `#4f46e5` | Indigo — active nav, links, link hover |
+| `--accent-bg` | `#eef2ff` | Indigo tint — pub-link hover bg |
+| Amber | `#b45309` / `#fffbeb` | Under Review badge, award text, Cum Laude |
 
 All secondary/muted text uses `--text-secondary` (#6b6860) — warm stone, not cool gray.
 
@@ -43,10 +42,10 @@ All secondary/muted text uses `--text-secondary` (#6b6860) — warm stone, not c
 | Edu school / year | 13px | 400 | — |
 | Edu note | 13px | 400 | Italic |
 | `h2` (section label) | 12px | 600 | Uppercase, `letter-spacing: 0.08em` |
-| Venue badge | 12px | 600 | Uppercase |
-| Venue stats line | 12px | 400 | `--text-secondary` |
+| Venue (pub list) | 13px | 400 | Italic, `--text`, no box |
+| Venue stats | 13px | 400 | `--text-secondary`, same line as venue |
 | Status badge | 12px | 600 | Uppercase |
-| Award badge | 12px | 500 | — |
+| Award (next to pub title) | 13px | 400 | Amber text `#b45309`, no box |
 | Footer | 12px | 400 | — |
 
 Only four sizes are used: 24px (name), 15px (content), 13px (secondary), 12px (labels and badges). Do not add in-between sizes such as 14px or 13.5px.
@@ -104,10 +103,8 @@ All transitions: `0.15s` on `color` and `border-color`.
 
 | Type | Color | Background | Border | Usage |
 |---|---|---|---|---|
-| Venue | `--accent` | `--accent-bg` | none | Conference name |
 | Under Review | `#b45309` | `#fffbeb` | none | Ongoing Work |
 | Ongoing | `--text-secondary` | `#f3f4f6` | none | Ongoing Work |
-| Award | `#b45309` | `#fffbeb` | `#fde68a` | Best Paper nomination |
 | Cum Laude | `#b45309` | none | none | Inline italic in degree line |
 
 ---
