@@ -40,7 +40,7 @@ Single-page layout with sections in this order:
 1. Profile
 2. News
 3. Research
-4. Publications
+4. Selected Publications (nav label stays "Publications")
 5. Ongoing Work
 6. Education
 
@@ -94,12 +94,25 @@ Two threads:
 
 ### Publications
 
-List in reverse chronological order. Show venue badge, paper link, and classifier link where available.
+Section heading is "Selected Publications" (KCI papers are left out, same as the industry CV). Entries are grouped by theme, matching the two Research threads:
+
+- Human Behavior (`h3.pub-group`)
+  - Moral emotions in the attention economy (`h4.pub-subgroup`): USENIX Security 2026, WWW 2026, ACL 2024, eCrime 2026
+  - Human behavior on the dark web: IMC 2026, EMNLP 2025
+- Machine Behavior: under-review paper (Under Review badge, title only, no authors), ACL 2026
+
+Within a group, first-author and co-first-author papers come first. Show venue badge, paper link, and classifier link where available. A paper without a link yet shows `.link-soon` "To appear".
+Below the badge row, `.venue-note` (12px secondary, own line) gives the acceptance rate and Google Scholar rank. Copy the wording from the CV so the two stay aligned; leave it out when the CV has none (eCrime).
 Venue badge format: `CONFERENCE YEAR (Findings)` for findings, `CONFERENCE YEAR` for main track.
 Next to the badge, `.venue-full` shows the conference's full name in 12px secondary gray, so non-specialist readers know the venue. It goes last in `.pub-meta` — after any award badge, so the chips stay grouped:
 IMC → ACM Internet Measurement Conference · USENIX Security → USENIX Security Symposium · ACL → Association for Computational Linguistics · WWW → The Web Conference · EMNLP → Empirical Methods in Natural Language Processing
 Classifier link label: "Korean & English Moral Emotion Classifier + Tutorial"
 Authors: each entry has a `.pub-authors` line (13.5px, secondary) between the title and the links, with full names in paper order. Jaehong Kim is in `<strong>` (weight 500, primary text color). `*` marks equal contribution, explained once by `.pub-note` below the list.
+
+---
+
+**Praise Attracts, Blame Echoes: Suspected Foreign Influence in Korean News Discussions on YouTube**
+eCrime 2026 (APWG Symposium on Electronic Crime Research) — to appear, no link yet
 
 ---
 
@@ -232,7 +245,7 @@ Only at transition points, not on every entry.
 | Type | Color | Usage |
 |---|---|---|
 | Venue | Indigo (#4f46e5 on #eef2ff) | Conference name |
-| Under Review | Amber (#b45309 on #fffbeb) | Ongoing Work |
+| Under Review | Amber (#b45309 on #fffbeb) | Selected Publications (Machine Behavior) |
 | Ongoing | Gray (--text-secondary on #f3f4f6) | Ongoing Work |
 | Award | Amber with border (#fde68a) | Best Paper nomination |
 | Cum Laude | Amber italic, inline | Degree line |

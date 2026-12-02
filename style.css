@@ -274,6 +274,36 @@ h1 {
 
 /* ── Publications ─────────────────────────────────── */
 
+.pub-group {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text);
+  margin: 40px 0 4px;
+}
+
+h2 + .pub-group {
+  margin-top: 0;
+}
+
+.pub-subgroup {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin: 28px 0 16px;
+}
+
+.pub-group + .pub-subgroup {
+  margin-top: 4px;
+}
+
+.pub-group + .pub-list {
+  margin-top: 16px;
+}
+
+.pub-title-last {
+  margin-bottom: 0;
+}
+
 .pub-list {
   list-style: none;
   display: flex;
@@ -299,7 +329,7 @@ h1 {
   margin-bottom: 8px;
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 4px 8px;
   flex-wrap: wrap;
 }
 
@@ -316,6 +346,12 @@ h1 {
 }
 
 .venue-full {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.venue-note {
+  flex-basis: 100%;
   font-size: 12px;
   color: var(--text-secondary);
 }
