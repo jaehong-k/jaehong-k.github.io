@@ -171,7 +171,7 @@ Apr 2024    Paper accepted to ACL 2024 (Findings)
 
 List in reverse chronological order.
 
-- Ph.D. Candidate, Culture Technology — KAIST (Expected Feb 2027)
+- Ph.D. Candidate, Culture Technology — KAIST (Expected Aug 2027)
 
 - M.S., Culture Technology — KAIST · Social Computing Lab (2023)
   Note: "Bridging social psychology theory and AI methodology"
